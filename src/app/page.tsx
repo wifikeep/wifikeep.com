@@ -178,7 +178,7 @@ export default function HomePage() {
               </div>
               <h4 className="text-xl font-bold text-white mb-2">Envelope Encryption</h4>
               <p className="text-slate-400 text-sm leading-relaxed">
-                Zero-knowledge AES-256-GCM encryption with row ID binding as Authenticated Additional Data (AAD) and multi-key rotation capabilities.
+                AES-256-GCM envelope encryption at rest with row ID binding as Authenticated Additional Data (AAD) and multi-key rotation capabilities.
               </p>
             </div>
           </div>
@@ -222,7 +222,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-2xl mx-auto mb-16">
             <h2 className="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2">Security Architecture</h2>
-            <h3 className="text-3xl sm:text-4xl font-black text-white">Zero-knowledge by design</h3>
+            <h3 className="text-3xl sm:text-4xl font-black text-white">Envelope-encrypted by design</h3>
             <p className="text-slate-400 mt-3 text-sm">
               Compare how WiFiKeep protects corporate and personal credentials compared to traditional practices.
             </p>
@@ -312,7 +312,7 @@ export default function HomePage() {
                     <span className="text-emerald-400">✓</span> Unlimited devices (Windows, Mac, Linux, iOS, Android)
                   </li>
                   <li className="flex items-center gap-2">
-                    <span className="text-emerald-400">✓</span> AES-256-GCM zero-knowledge vault
+                    <span className="text-emerald-400">✓</span> AES-256-GCM encrypted vault
                   </li>
                   <li className="flex items-center gap-2">
                     <span className="text-emerald-400">✓</span> Background synchronization
@@ -344,10 +344,13 @@ export default function HomePage() {
                     Per-Seat
                   </span>
                 </div>
-                <div className="flex items-baseline gap-1 mb-6">
+                <div className="flex items-baseline gap-1 mb-2">
                   <span className="text-4xl font-black text-white">$3</span>
                   <span className="text-slate-400 text-sm">/ seat / month</span>
                 </div>
+                <p className="text-xs font-medium text-indigo-300 mb-6">
+                  Minimum 2 seats ($6/mo) when sharing (owner + 1 collaborator).
+                </p>
                 <p className="text-slate-400 text-sm mb-6">
                   Designed for companies, agencies, co-working spaces, and families who need secure Wi-Fi sharing.
                 </p>
