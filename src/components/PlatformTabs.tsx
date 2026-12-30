@@ -31,11 +31,11 @@ const PLATFORMS: PlatformInfo[] = [
     capabilities: {
       import: "Exports saved profiles via netsh wlan XML parser",
       apply: "Applies networks directly to Windows WLAN service",
-      technology: "Native Electron Desktop App + C++ WLAN bindings",
+      technology: "Electron Desktop App with native netsh WLAN XML integration",
     },
     sampleCommand: "netsh wlan show profile",
     downloadLabel: "Download Windows Installer (.exe)",
-    downloadUrl: "https://github.com/wifikeep/wifikeep/releases",
+    downloadUrl: "https://app.wifikeep.com/downloads",
   },
   {
     id: "macos",
@@ -52,7 +52,7 @@ const PLATFORMS: PlatformInfo[] = [
     },
     sampleCommand: "networksetup -listpreferredwirelessnetworks en0",
     downloadLabel: "Download macOS DMG (.dmg)",
-    downloadUrl: "https://github.com/wifikeep/wifikeep/releases",
+    downloadUrl: "https://app.wifikeep.com/downloads",
   },
   {
     id: "linux",
@@ -69,7 +69,7 @@ const PLATFORMS: PlatformInfo[] = [
     },
     sampleCommand: "nmcli -s -g 802-11-wireless-security.psk connection show <SSID>",
     downloadLabel: "Download Linux AppImage / .deb",
-    downloadUrl: "https://github.com/wifikeep/wifikeep/releases",
+    downloadUrl: "https://app.wifikeep.com/downloads",
   },
   {
     id: "ios",

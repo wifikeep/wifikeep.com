@@ -16,17 +16,17 @@ const FAQS: FaqItem[] = [
   {
     question: "Is WiFiKeep free to use?",
     answer:
-      "Yes! Individual use is 100% free forever. Single users can sync an unlimited number of Wi-Fi networks across unlimited Windows, macOS, Linux, iPhone, and Android devices without paying a dime. We only charge when you share Wi-Fi networks with other people, billed at a flat $3 per seat per month powered by Billama.",
+      "Yes! Personal use (1 user) is $0 forever. Single users can sync an unlimited number of Wi-Fi networks across unlimited Windows, macOS, Linux, iPhone, and Android devices. Team Sharing starts at 2 seats ($6/mo — owner + 1 collaborator) and scales at $3 per seat per month for each additional collaborator, billed through Billama.",
   },
   {
     question: "How are my Wi-Fi credentials protected?",
     answer:
-      "We treat Wi-Fi passwords with zero-knowledge security. Every password stored in our database is encrypted with AES-256-GCM envelope encryption. The network's unique ID is bound as Authenticated Additional Data (AAD) to prevent ciphertext relocation attacks, and multi-key rotation is supported. Your credentials are never stored or logged in plaintext.",
+      "Wi-Fi passwords are encrypted at rest using server-side AES-256-GCM envelope encryption. The network's unique ID is bound as Authenticated Additional Data (AAD) to prevent ciphertext relocation attacks, and multi-key rotation is supported. Your credentials are never stored or logged in plaintext.",
   },
   {
     question: "How does the team sharing & per-seat billing work?",
     answer:
-      "When you share a network with a coworker, guest, or family member, they are assigned a seat in your organization. You can grant either 'Read' (view credentials & join) or 'Manage' (edit network details) permissions. Billing is automatically calculated at $3 per active sharing seat per month through our Billama integration. If you remove someone from your shared networks, your seat count adjusts automatically.",
+      "When you share a network with a coworker, guest, or family member, they are assigned a seat in your plan. Sharing starts at 2 seats ($6/mo — owner + 1 collaborator) and scales at $3/seat/mo for each additional distinct collaborator. You can grant either 'Read' (view credentials & join) or 'Manage' (edit network details) permissions, and removing someone adjusts your seat count automatically via Billama.",
   },
   {
     question: "Can I self-host WiFiKeep in my company's infrastructure?",

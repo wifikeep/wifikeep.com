@@ -123,8 +123,7 @@ export default function RootLayout({
                   The cross-platform Wi-Fi synchronization engine. Free for individuals, affordable per-seat sharing for teams.
                 </p>
                 <div className="flex items-center gap-2 text-xs text-slate-500">
-                  <span className="inline-block h-2 w-2 rounded-full bg-emerald-500"></span>
-                  <span>Systems Operational · app.wifikeep.com</span>
+                  <span>app.wifikeep.com</span>
                 </div>
               </div>
 
@@ -141,17 +140,17 @@ export default function RootLayout({
               <div>
                 <p className="font-semibold text-white text-xs uppercase tracking-wider mb-3">Enterprise</p>
                 <ul className="space-y-2 text-xs">
-                  <li><a href="#security" className="hover:text-white transition-colors">Zero-Knowledge AES-256</a></li>
+                  <li><a href="#security" className="hover:text-white transition-colors">AES-256-GCM Envelope Encryption</a></li>
                   <li><a href="#security" className="hover:text-white transition-colors">FreeIPA / LDAP Single Sign-On</a></li>
-                  <li><a href="https://github.com/wifikeep/wifikeep/tree/main/deploy/helm/wifikeep" className="hover:text-white transition-colors">Kubernetes Helm Chart</a></li>
-                  <li><a href="https://github.com/wifikeep/wifikeep/blob/main/deploy/docker-compose.yml" className="hover:text-white transition-colors">Docker Compose Stack</a></li>
+                  <li><a href="mailto:support@wifikeep.com?subject=Self-Hosting%20WiFiKeep%20Helm%20Chart" className="hover:text-white transition-colors">Kubernetes Helm Chart</a></li>
+                  <li><a href="mailto:support@wifikeep.com?subject=Self-Hosting%20WiFiKeep%20Docker%20Compose" className="hover:text-white transition-colors">Docker Compose Stack</a></li>
                 </ul>
               </div>
 
               <div>
                 <p className="font-semibold text-white text-xs uppercase tracking-wider mb-3">Connect</p>
                 <ul className="space-y-2 text-xs">
-                  <li><a href="https://github.com/wifikeep/wifikeep" className="hover:text-white transition-colors">GitHub Repository</a></li>
+                  <li><a href="https://app.wifikeep.com" className="hover:text-white transition-colors">Web App</a></li>
                   <li><a href="https://billama.net" className="hover:text-white transition-colors">Billama Billing Platform</a></li>
                   <li><a href="https://app.wifikeep.com/login" className="hover:text-white transition-colors">Account Portal</a></li>
                   <li><a href="mailto:support@wifikeep.com" className="hover:text-white transition-colors">Contact Support</a></li>
@@ -162,9 +161,9 @@ export default function RootLayout({
             <div className="pt-8 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500">
               <p>© {new Date().getFullYear()} WiFiKeep. All rights reserved.</p>
               <div className="flex gap-6 mt-4 sm:mt-0">
-                <a href="https://app.wifikeep.com" className="hover:text-slate-400">Privacy Policy</a>
-                <a href="https://app.wifikeep.com" className="hover:text-slate-400">Terms of Service</a>
-                <a href="https://github.com/wifikeep/wifikeep" className="hover:text-slate-400">Source Code</a>
+                <a href="/privacy" className="hover:text-slate-400">Privacy Policy</a>
+                <a href="/terms" className="hover:text-slate-400">Terms of Service</a>
+                <a href="/#security" className="hover:text-slate-400">Security</a>
               </div>
             </div>
           </div>
